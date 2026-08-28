@@ -1,9 +1,9 @@
 name: 每日新闻自动推送（企业微信版）
 
-# 触发条件：每天北京时间10点自动运行 + 支持手动触发
+# 触发条件：每天北京时间9点自动运行 + 支持手动触发
 on: 
   schedule:
-    - cron: "17 2 * * *"  # UTC时间0点 = 北京时间10点17，可自行调整
+    - cron: "17 1 * * *"  # UTC时间1点 = 北京时间9点
   workflow_dispatch:  # 允许手动在GitHub页面触发
 
 jobs:
@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 检出代码
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
       - name: 设置Python环境
         uses: actions/setup-python@v5
