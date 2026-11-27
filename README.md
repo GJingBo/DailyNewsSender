@@ -4,3 +4,6 @@
 AI写的，GitHub有延迟。
 
 延迟将近3个小时。
+
+
+现已部署到Cloudflare。
